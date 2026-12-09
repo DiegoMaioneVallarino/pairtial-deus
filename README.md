@@ -1,5 +1,5 @@
 # Pairtial DeusFX
-Build 0001 | 0.0.1-dev | Foundation
+Build 0002 | 0.0.2-dev | Core Data Model
 
 Independent C++20 procedural platform bootstrap. No graphics or graph runtime yet.
 
@@ -16,4 +16,6 @@ Windows: `.\out\debug\apps\deusfx-cli\deusfx-cli.exe --version`
 Use `--help` or `--self-test` for other commands. Repeat with `release` for optimized builds.
 
 No external C++ dependencies in this build. Catch2, spdlog and vcpkg integration deferred until approved. CI configuration is provided but hosted CI has not run. License approval pending; do not publish as open source until approved.
-"# pairtial-deus" 
+
+## Data model
+Include `deusfx/data.hpp`. UUIDs support canonical text round trips; strong IDs distinguish node, port, type and asset identities. Value supports ten storage alternatives. TypeRegistry rejects duplicate names and IDs. No persistent project format yet.
