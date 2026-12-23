@@ -53,7 +53,7 @@
 | DFX-F-0044 | Datos columnares compatibles con Apache Arrow | N | M3 | planned |
 | DFX-F-0045 | Metadatos semánticos de atributo (posición, vector, normal, color) | H | M3 | planned |
 | DFX-F-0046 | Gaussian splats como tipo de primitiva nativo | H22 | M3 | planned |
-| DFX-F-0047 | Primitivas: box, sphere, grid, circle, tube, cone, torus, line, plane, sólidos platónicos | H | M3 | planned |
+| DFX-F-0047 | Primitivas: box, sphere, grid, circle, tube, cone, torus, line, plane, sólidos platónicos | H | M3 | partial |
 | DFX-F-0048 | Curvas: dibujo, resample, refine, carve, fillet, edición de puntos de control | H | M3 | planned |
 | DFX-F-0049 | Transform, mirror, align, match size, center | H | M3 | planned |
 | DFX-F-0050 | Deformadores: bend, twist, taper, lattice, path deform, wrinkle, smooth | H | M3 | planned |

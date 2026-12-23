@@ -96,4 +96,12 @@ Linux Debug, Release and Clang ASan/UBSan: 62/62 each. Initial build interrupted
 
 ### Proposed next build
 
-0013: primitive generators (M3), box, grid and sphere with validated parameters and topology.
+0013: primitive generators (M3), box, grid and sphere with validated parameters and topology. Linux verified.
+
+### Build 0013 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 67/67 each. Initial compilation timed out; resumed. CLI version expectation was stale; corrected and reran all suites. Box, XZ grid and UV sphere with outward winding, shared poles, validated dimensions and resolution. Grid max 63 cells per axis; sphere max 64 segments/rings; dimensions 1e-100 to 1e100. Random IDs, no UV attributes, no graph integration, quadratic construction inherited. Independent review, Windows/macOS, remote CI, license and maintainer approval pending.
+
+### Proposed next build
+
+0014: geometry operators, affine transforms and validation.

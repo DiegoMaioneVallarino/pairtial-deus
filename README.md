@@ -44,3 +44,7 @@ Point geometry container (`deusfx/geometry.hpp`): stable IDs, finite positions, 
 
 ### Build 0012
 Geometry now supports polygon primitives with stable primitive and corner IDs, derived undirected edges and directed incidence, adjacency queries and structural validation. Referenced points cannot be removed until their polygons are removed. Nonmanifold topology is representable; geometric validity is not guaranteed.
+
+### Build 0013
+
+Reference box, grid and UV sphere generators in `deusfx/primitives.hpp`. Linux 67/67 tests in Debug, Release and Clang ASan/UBSan.
