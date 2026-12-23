@@ -113,3 +113,11 @@ Linux Debug, Release and Clang ASan/UBSan: 73/73 each. Initial builds interrupte
 ### Proposed next build
 
 0015: geometry attribute operations.
+
+### Build 0015 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 79/79 each. Initial compilation interrupted by timeout; resumed successfully. Point attribute removal, rename, validated column replacement, non-destructive fill, affine real mapping, finite real statistics and UUID-matched transfer. Defaults unchanged by fill/map; transfer creates missing column with source default, preserves existing target default. No spatial transfer, vertex/primitive domains, graph integration or independent review. Allocation exceptions may propagate. Windows/macOS, remote CI and maintainer acceptance pending. DFX-F-0070 partial.
+
+### Proposed next build
+
+0016: geometry graph integration; immutable geometry values and executable geometry operators, with explicit cache and persistence semantics.

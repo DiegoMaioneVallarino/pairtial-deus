@@ -1,4 +1,4 @@
-add_library(deusfx_core STATIC src/core.cpp src/data.cpp src/serialization.cpp src/transaction.cpp src/node_registry.cpp src/graph.cpp src/evaluator.cpp src/project.cpp src/geometry.cpp src/primitives.cpp src/geometry_ops.cpp)
+add_library(deusfx_core STATIC src/core.cpp src/data.cpp src/serialization.cpp src/transaction.cpp src/node_registry.cpp src/graph.cpp src/evaluator.cpp src/project.cpp src/geometry.cpp src/primitives.cpp src/geometry_ops.cpp src/attribute_ops.cpp)
 add_library(deusfx::core ALIAS deusfx_core)
 target_include_directories(deusfx_core PUBLIC include "${CMAKE_CURRENT_BINARY_DIR}/generated")
 configure_file(include/deusfx/version.hpp.in generated/deusfx/version.hpp @ONLY)

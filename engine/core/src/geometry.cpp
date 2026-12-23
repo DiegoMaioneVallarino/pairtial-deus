@@ -105,3 +105,20 @@ bool Geometry::valid() const {
     } return true;
 }
 }
+namespace deusfx {
+Result<int> Geometry::remove_attribute(const std::string& name) {
+    if (!attributes_.erase(name)) return Error{ErrorCode::invalid_argument,"unknown attribute"};
+    return 0;
+}
+Result<int> Geometry::rename_attribute(const std::string& from, std::string to) {
+    auto it=attributes_.find(from);
+    if(it==attributes_.end()||to.empty()||to=="P"||attributes_.contains(to)) return Error{ErrorCode::invalid_argument,"invalid rename"};
+    attributes_.emplace(std::move(to),it->second); attributes_.erase(it); return 0;
+}
+Result<int> Geometry::replace_attribute(const std::string& name, std::vector<Value> values) {
+    auto it=attributes_.find(name);
+    if(it==attributes_.end()||values.size()!=points_.size()) return Error{ErrorCode::invalid_argument,"invalid attribute column"};
+    for(const auto& v:values) if(kind(v)!=kind(it->second.default_value)) return Error{ErrorCode::invalid_argument,"attribute type mismatch"};
+    it->second.values.swap(values); return 0;
+}
+}

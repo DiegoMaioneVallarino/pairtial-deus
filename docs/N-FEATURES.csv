@@ -68,7 +68,7 @@ DFX-F-0066,"Array, copy and transform",H,M3,planned,,,,
 DFX-F-0067,"Jitter, sort y resample",H,M3,planned,,,,
 DFX-F-0068,"Grupos por rango, normal, bounds, expresión; expand, combine, promote",H,M3,planned,,,,
 DFX-F-0069,"Blast, split, connectivity, partition",H,M3,partial,,0012,tests/topology_tests.cpp; roadmap verification,Polygon primitives and adjacency queries; Linux verified; other primitive types and connectivity operators pending
-DFX-F-0070,"Atributos: create, delete, rename, copy, transfer, promote, randomize, noise, blur, adjust, fade",H,M3,partial,,0011,tests/geometry_tests.cpp; roadmap verification,"Typed point columns, defaults and edits; Linux verified; remaining domains/types/operators pending"
+DFX-F-0070,"Atributos: create, delete, rename, copy, transfer, promote, randomize, noise, blur, adjust, fade",H,M3,partial,,0015,tests/attribute_ops_tests.cpp; roadmap verification,Point create/delete/rename/fill/real map/stats/UUID transfer; Linux verified; other domains and operations pending
 DFX-F-0071,"Atributos desde mapas, volúmenes y piezas",H,M3,planned,,,,
 DFX-F-0072,"Caché y tiempo: File Cache, TimeShift, TimeBlend, Trail",H,M3,planned,,,,
 DFX-F-0073,Fractura y split Voronoi,H,M3,planned,,,,

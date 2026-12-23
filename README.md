@@ -50,3 +50,5 @@ Geometry now supports polygon primitives with stable primitive and corner IDs, d
 Reference box, grid and UV sphere generators in `deusfx/primitives.hpp`. Linux 67/67 tests in Debug, Release and Clang ASan/UBSan.
 
 Build 0014: `deusfx/geometry_ops.hpp` provides position-only affine transforms, translation, axis-angle rotation and pivot scaling. Linux 73/73 tests in each of three configurations.
+
+Build 0015 adds point attribute schema edits, validated column replacement, non-destructive fill and real mapping, real statistics and UUID-based transfer. See `deusfx/attribute_ops.hpp` and the build roadmap.

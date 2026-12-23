@@ -32,6 +32,9 @@ public:
     Result<int> remove_point(PointId id);
     Result<int> add_attribute(std::string name, Value default_value);
     Result<int> set_attribute(PointId id, const std::string& name, Value value);
+    Result<int> remove_attribute(const std::string& name);
+    Result<int> rename_attribute(const std::string& from, std::string to);
+    Result<int> replace_attribute(const std::string& name, std::vector<Value> values);
     std::optional<Bounds3> bounds() const noexcept;
     bool valid() const;
 };
