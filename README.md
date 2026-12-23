@@ -1,7 +1,7 @@
 # Pairtial DeusFX
-Build 0006 | 0.0.6-dev | Node Registry
+Build 0007 | 0.0.7-dev | Graph Engine
 
-Independent C++20 procedural platform bootstrap. No graphics or graph runtime yet.
+Independent C++20 procedural platform bootstrap. Typed graph editing is available; no graphics or graph evaluation yet.
 
 ## Build
 Install CMake 3.25+, Ninja and a C++20 compiler with syncstream support. On Windows use a Visual Studio Developer PowerShell with MSVC.

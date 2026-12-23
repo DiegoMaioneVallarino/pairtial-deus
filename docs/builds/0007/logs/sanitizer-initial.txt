@@ -1,0 +1,117 @@
+-- The CXX compiler identification is Clang 17.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/swift/usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /mnt/data/b7/out/sanitizer
+[1/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/core.cpp.o
+[2/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/data.cpp.o
+[3/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/node_registry.cpp.o
+[4/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/serialization.cpp.o
+[5/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/transaction.cpp.o
+[6/25] Building CXX object apps/deusfx-cli/CMakeFiles/deusfx-cli.dir/main.cpp.o
+[7/25] Building CXX object tests/CMakeFiles/deusfx_core_tests.dir/core_tests.cpp.o
+[8/25] Building CXX object CMakeFiles/deusfx_buffer_bench.dir/benchmarks/buffer_bench.cpp.o
+[9/25] Building CXX object tests/CMakeFiles/deusfx_data_tests.dir/data_tests.cpp.o
+[10/25] Building CXX object tests/CMakeFiles/deusfx_buffer_tests.dir/buffer_tests.cpp.o
+[11/25] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/graph.cpp.o
+[12/25] Linking CXX static library engine/core/libdeusfx_core.a
+[13/25] Building CXX object tests/CMakeFiles/deusfx_transaction_tests.dir/transaction_tests.cpp.o
+[14/25] Linking CXX executable deusfx_buffer_bench
+[15/25] Building CXX object tests/CMakeFiles/deusfx_serialization_tests.dir/serialization_tests.cpp.o
+[16/25] Linking CXX executable apps/deusfx-cli/deusfx-cli
+[17/25] Linking CXX executable tests/deusfx_core_tests
+[18/25] Linking CXX executable tests/deusfx_data_tests
+[19/25] Linking CXX executable tests/deusfx_buffer_tests
+[20/25] Linking CXX executable tests/deusfx_serialization_tests
+[21/25] Linking CXX executable tests/deusfx_transaction_tests
+[22/25] Building CXX object tests/CMakeFiles/deusfx_node_tests.dir/node_tests.cpp.o
+[23/25] Building CXX object tests/CMakeFiles/deusfx_graph_tests.dir/graph_tests.cpp.o
+[24/25] Linking CXX executable tests/deusfx_node_tests
+[25/25] Linking CXX executable tests/deusfx_graph_tests
+Internal ctest changing into directory: /mnt/data/b7/out/sanitizer
+Test project /mnt/data/b7/out/sanitizer
+      Start  1: core.unit
+ 1/34 Test  #1: core.unit ........................***Failed    0.01 sec
+
+      Start  2: cli.version
+ 2/34 Test  #2: cli.version ......................***Failed  Required regular expression not found. Regex=[Pairtial DeusFX 0.0.6-dev
+]  0.01 sec
+Pairtial DeusFX 0.0.7-dev
+
+      Start  3: cli.help
+ 3/34 Test  #3: cli.help .........................   Passed    0.01 sec
+      Start  4: cli.self_test
+ 4/34 Test  #4: cli.self_test ....................   Passed    0.01 sec
+      Start  5: cli.invalid
+ 5/34 Test  #5: cli.invalid ......................   Passed    0.01 sec
+      Start  6: data.uuid
+ 6/34 Test  #6: data.uuid ........................   Passed    0.01 sec
+      Start  7: data.ids
+ 7/34 Test  #7: data.ids .........................   Passed    0.01 sec
+      Start  8: data.values
+ 8/34 Test  #8: data.values ......................   Passed    0.01 sec
+      Start  9: data.registry
+ 9/34 Test  #9: data.registry ....................   Passed    0.01 sec
+      Start 10: buffer.bounds
+10/34 Test #10: buffer.bounds ....................   Passed    0.01 sec
+      Start 11: buffer.lifetime
+11/34 Test #11: buffer.lifetime ..................   Passed    0.01 sec
+      Start 12: buffer.budget
+12/34 Test #12: buffer.budget ....................   Passed    0.01 sec
+      Start 13: buffer.layouts
+13/34 Test #13: buffer.layouts ...................   Passed    0.27 sec
+      Start 14: serialization.values
+14/34 Test #14: serialization.values .............   Passed    0.01 sec
+      Start 15: serialization.uuid
+15/34 Test #15: serialization.uuid ...............   Passed    0.01 sec
+      Start 16: serialization.malformed
+16/34 Test #16: serialization.malformed ..........   Passed    0.01 sec
+      Start 17: serialization.buffer
+17/34 Test #17: serialization.buffer .............   Passed    0.01 sec
+      Start 18: serialization.files
+18/34 Test #18: serialization.files ..............   Passed    0.01 sec
+      Start 19: transaction.composite
+19/34 Test #19: transaction.composite ............   Passed    0.01 sec
+      Start 20: transaction.rollback
+20/34 Test #20: transaction.rollback .............   Passed    0.01 sec
+      Start 21: transaction.history
+21/34 Test #21: transaction.history ..............   Passed    0.01 sec
+      Start 22: transaction.validation
+22/34 Test #22: transaction.validation ...........   Passed    0.01 sec
+      Start 23: transaction.changes
+23/34 Test #23: transaction.changes ..............   Passed    0.01 sec
+      Start 24: node.builtins
+24/34 Test #24: node.builtins ....................   Passed    0.01 sec
+      Start 25: node.versions
+25/34 Test #25: node.versions ....................   Passed    0.01 sec
+      Start 26: node.ports
+26/34 Test #26: node.ports .......................   Passed    0.01 sec
+      Start 27: node.parameters
+27/34 Test #27: node.parameters ..................   Passed    0.01 sec
+      Start 28: node.contracts
+28/34 Test #28: node.contracts ...................   Passed    0.01 sec
+      Start 29: graph.instances
+29/34 Test #29: graph.instances ..................   Passed    0.01 sec
+      Start 30: graph.connections
+30/34 Test #30: graph.connections ................   Passed    0.01 sec
+      Start 31: graph.cycles
+31/34 Test #31: graph.cycles .....................   Passed    0.01 sec
+      Start 32: graph.dependencies
+32/34 Test #32: graph.dependencies ...............   Passed    0.01 sec
+      Start 33: graph.history
+33/34 Test #33: graph.history ....................   Passed    0.01 sec
+      Start 34: graph.parameters
+34/34 Test #34: graph.parameters .................   Passed    0.01 sec
+
+94% tests passed, 2 tests failed out of 34
+
+Total Test time (real) =   0.57 sec
+
+The following tests FAILED:
+	  1 - core.unit (Failed)
+	  2 - cli.version (Failed)
+Errors while running CTest

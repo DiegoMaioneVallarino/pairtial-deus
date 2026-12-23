@@ -14,7 +14,7 @@ Build 0001: bootstrap, CLI, errors/logging; prior report 5/5 Debug and Release. 
 | 0004 | Serialization | 0003 | SPEC-005; versioned round-trip, malformed files, atomic save | partial (Linux verified) |
 | 0005 | Transactions | 0004 | SPEC-006; atomic rollback and undo/redo | partial (Linux verified; graph integration pending) |
 | 0006 | Node registry | 0002 | typed descriptors, stable IDs, duplicate rejection | Linux verified; independent review pending |
-| 0007 | Graph engine | 0005,0006 | SPEC-007; typed connections, cycle rejection | planned |
+| 0007 | Graph engine | 0005,0006 | SPEC-007; typed connections, cycle rejection | Linux verified; transaction integration partial |
 | 0008 | Evaluator | 0007 | SPEC-008; deterministic DAG evaluation, diagnostics | planned |
 | 0009 | Cache/scheduler | 0008 | SPEC-009; incremental invalidation, cancellation, bounded cache | planned |
 | 0010 | First procedural graph | 0009 | CLI computes (5+3)*2=16; edit input, verify selective recook and persistence | planned |

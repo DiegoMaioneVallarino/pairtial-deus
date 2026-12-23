@@ -1,0 +1,11 @@
+build: '0007'
+parent_commit: 'e3144e5fccfd206a174438ef552690654d525b7e'
+commit: 'See external BUILD-COMMIT.json'
+status: verified-platform
+feature_ids: [DFX-F-0001, DFX-F-0016, DFX-F-0026]
+spec_ids: [SPEC-007, SPEC-006]
+platforms: [Linux]
+results: {debug: '34/34', release: '34/34', asan_ubsan: '34/34'}
+reviewer: null
+approval: null
+deviations: ['Graph-specific undo/redo; shared TransactionEngine integration pending', 'Initial version assertions failed; corrected and rerun', 'Independent review and other platforms pending']

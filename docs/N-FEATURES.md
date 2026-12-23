@@ -7,7 +7,7 @@
 
 | ID | Feature | Origin | Target | Status |
 |---|---|---|---|---|
-| DFX-F-0001 | Grafo dirigido de nodos con evaluación bajo demanda (cooking) | H | M2 | planned |
+| DFX-F-0001 | Grafo dirigido de nodos con evaluación bajo demanda (cooking) | H | M2 | partial |
 | DFX-F-0002 | Invalidación incremental: solo se recalculan los nodos dependientes | H | M2 | planned |
 | DFX-F-0003 | Caché de resultados por nodo con claves hash | H, P | M2 | planned |
 | DFX-F-0004 | Evaluación perezosa: solo se computa lo que pide la salida visible | H | M2 | planned |
@@ -22,7 +22,7 @@
 | DFX-F-0013 | Nodos utilitarios: Switch, Null, Output, Object Merge | H | M2 | planned |
 | DFX-F-0014 | Flags de nodo: display, render, template, bypass | H | M2 | planned |
 | DFX-F-0015 | Bloqueo de nodos con datos congelados (lock, stash) | H | M2 | planned |
-| DFX-F-0016 | Detección de ciclos en el grafo | P | M2 | planned |
+| DFX-F-0016 | Detección de ciclos en el grafo | P | M2 | partial |
 | DFX-F-0017 | Cancelación e interrupción de evaluaciones largas | H | M2 | planned |
 | DFX-F-0018 | Evaluación paralela multihilo de ramas independientes | H, P | M2 | planned |
 | DFX-F-0019 | Presupuestos de memoria y desalojo de caché configurables | P | M2 | planned |

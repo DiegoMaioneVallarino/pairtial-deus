@@ -1,0 +1,80 @@
+[0/1] Re-running CMake...
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/b7/out/sanitizer
+[1/3] Building CXX object tests/CMakeFiles/deusfx_core_tests.dir/core_tests.cpp.o
+[2/3] Linking CXX executable tests/deusfx_core_tests
+Internal ctest changing into directory: /mnt/data/b7/out/sanitizer
+Test project /mnt/data/b7/out/sanitizer
+      Start  1: core.unit
+ 1/34 Test  #1: core.unit ........................   Passed    0.01 sec
+      Start  2: cli.version
+ 2/34 Test  #2: cli.version ......................   Passed    0.01 sec
+      Start  3: cli.help
+ 3/34 Test  #3: cli.help .........................   Passed    0.01 sec
+      Start  4: cli.self_test
+ 4/34 Test  #4: cli.self_test ....................   Passed    0.01 sec
+      Start  5: cli.invalid
+ 5/34 Test  #5: cli.invalid ......................   Passed    0.01 sec
+      Start  6: data.uuid
+ 6/34 Test  #6: data.uuid ........................   Passed    0.01 sec
+      Start  7: data.ids
+ 7/34 Test  #7: data.ids .........................   Passed    0.01 sec
+      Start  8: data.values
+ 8/34 Test  #8: data.values ......................   Passed    0.01 sec
+      Start  9: data.registry
+ 9/34 Test  #9: data.registry ....................   Passed    0.01 sec
+      Start 10: buffer.bounds
+10/34 Test #10: buffer.bounds ....................   Passed    0.01 sec
+      Start 11: buffer.lifetime
+11/34 Test #11: buffer.lifetime ..................   Passed    0.01 sec
+      Start 12: buffer.budget
+12/34 Test #12: buffer.budget ....................   Passed    0.01 sec
+      Start 13: buffer.layouts
+13/34 Test #13: buffer.layouts ...................   Passed    0.28 sec
+      Start 14: serialization.values
+14/34 Test #14: serialization.values .............   Passed    0.01 sec
+      Start 15: serialization.uuid
+15/34 Test #15: serialization.uuid ...............   Passed    0.01 sec
+      Start 16: serialization.malformed
+16/34 Test #16: serialization.malformed ..........   Passed    0.01 sec
+      Start 17: serialization.buffer
+17/34 Test #17: serialization.buffer .............   Passed    0.01 sec
+      Start 18: serialization.files
+18/34 Test #18: serialization.files ..............   Passed    0.01 sec
+      Start 19: transaction.composite
+19/34 Test #19: transaction.composite ............   Passed    0.01 sec
+      Start 20: transaction.rollback
+20/34 Test #20: transaction.rollback .............   Passed    0.01 sec
+      Start 21: transaction.history
+21/34 Test #21: transaction.history ..............   Passed    0.01 sec
+      Start 22: transaction.validation
+22/34 Test #22: transaction.validation ...........   Passed    0.01 sec
+      Start 23: transaction.changes
+23/34 Test #23: transaction.changes ..............   Passed    0.01 sec
+      Start 24: node.builtins
+24/34 Test #24: node.builtins ....................   Passed    0.01 sec
+      Start 25: node.versions
+25/34 Test #25: node.versions ....................   Passed    0.01 sec
+      Start 26: node.ports
+26/34 Test #26: node.ports .......................   Passed    0.01 sec
+      Start 27: node.parameters
+27/34 Test #27: node.parameters ..................   Passed    0.01 sec
+      Start 28: node.contracts
+28/34 Test #28: node.contracts ...................   Passed    0.01 sec
+      Start 29: graph.instances
+29/34 Test #29: graph.instances ..................   Passed    0.01 sec
+      Start 30: graph.connections
+30/34 Test #30: graph.connections ................   Passed    0.01 sec
+      Start 31: graph.cycles
+31/34 Test #31: graph.cycles .....................   Passed    0.01 sec
+      Start 32: graph.dependencies
+32/34 Test #32: graph.dependencies ...............   Passed    0.01 sec
+      Start 33: graph.history
+33/34 Test #33: graph.history ....................   Passed    0.01 sec
+      Start 34: graph.parameters
+34/34 Test #34: graph.parameters .................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 34
+
+Total Test time (real) =   0.60 sec
