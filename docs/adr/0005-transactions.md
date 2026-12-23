@@ -1,0 +1,2 @@
+# ADR 0005: Snapshot transactions
+Use ordered key/value state and staged full snapshots to provide atomic in-memory edits before graph integration. Commands are data-only assignments/deletions. History defaults to 128 entries, not a byte budget. Undo/redo validate candidate state; new commits clear redo. No durable journal, concurrency, nested transactions or graph-specific validation yet. Touched keys are reported even when values are unchanged. Future graph integration should replace full copies with structural sharing or deltas.

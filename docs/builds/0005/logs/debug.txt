@@ -1,0 +1,93 @@
+Preset CMake variables:
+
+  CMAKE_BUILD_TYPE="Debug"
+  CMAKE_EXPORT_COMPILE_COMMANDS="ON"
+
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/b5/out/debug
+[1/19] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/core.cpp.o
+[2/19] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/data.cpp.o
+[3/19] Building CXX object apps/deusfx-cli/CMakeFiles/deusfx-cli.dir/main.cpp.o
+[4/19] Building CXX object tests/CMakeFiles/deusfx_core_tests.dir/core_tests.cpp.o
+[5/19] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/serialization.cpp.o
+In file included from /mnt/data/b5/engine/core/include/deusfx/serialization.hpp:3,
+                 from /mnt/data/b5/engine/core/src/serialization.cpp:1:
+/mnt/data/b5/engine/core/include/deusfx/buffer.hpp: In constructor 'deusfx::TypedBuffer<T, Alignment>::TypedBuffer(std::size_t, std::shared_ptr<deusfx::MemoryBudget>)':
+/mnt/data/b5/engine/core/include/deusfx/buffer.hpp:53:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   53 |         if(!budget) throw std::invalid_argument("null budget"); storage_=std::make_shared<Storage>(n,std::move(budget));
+      |         ^~
+/mnt/data/b5/engine/core/include/deusfx/buffer.hpp:53:65: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   53 |         if(!budget) throw std::invalid_argument("null budget"); storage_=std::make_shared<Storage>(n,std::move(budget));
+      |                                                                 ^~~~~~~~
+[6/19] Building CXX object CMakeFiles/deusfx_buffer_bench.dir/benchmarks/buffer_bench.cpp.o
+[7/19] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/transaction.cpp.o
+[8/19] Linking CXX static library engine/core/libdeusfx_core.a
+[9/19] Building CXX object tests/CMakeFiles/deusfx_buffer_tests.dir/buffer_tests.cpp.o
+[10/19] Building CXX object tests/CMakeFiles/deusfx_data_tests.dir/data_tests.cpp.o
+[11/19] Linking CXX executable deusfx_buffer_bench
+[12/19] Linking CXX executable apps/deusfx-cli/deusfx-cli
+[13/19] Linking CXX executable tests/deusfx_core_tests
+[14/19] Linking CXX executable tests/deusfx_data_tests
+[15/19] Linking CXX executable tests/deusfx_buffer_tests
+[16/19] Building CXX object tests/CMakeFiles/deusfx_serialization_tests.dir/serialization_tests.cpp.o
+[17/19] Building CXX object tests/CMakeFiles/deusfx_transaction_tests.dir/transaction_tests.cpp.o
+[18/19] Linking CXX executable tests/deusfx_serialization_tests
+[19/19] Linking CXX executable tests/deusfx_transaction_tests
+Test project /mnt/data/b5/out/debug
+      Start  1: core.unit
+ 1/23 Test  #1: core.unit ........................   Passed    0.00 sec
+      Start  2: cli.version
+ 2/23 Test  #2: cli.version ......................   Passed    0.00 sec
+      Start  3: cli.help
+ 3/23 Test  #3: cli.help .........................   Passed    0.00 sec
+      Start  4: cli.self_test
+ 4/23 Test  #4: cli.self_test ....................   Passed    0.00 sec
+      Start  5: cli.invalid
+ 5/23 Test  #5: cli.invalid ......................   Passed    0.00 sec
+      Start  6: data.uuid
+ 6/23 Test  #6: data.uuid ........................   Passed    0.00 sec
+      Start  7: data.ids
+ 7/23 Test  #7: data.ids .........................   Passed    0.00 sec
+      Start  8: data.values
+ 8/23 Test  #8: data.values ......................   Passed    0.00 sec
+      Start  9: data.registry
+ 9/23 Test  #9: data.registry ....................   Passed    0.00 sec
+      Start 10: buffer.bounds
+10/23 Test #10: buffer.bounds ....................   Passed    0.00 sec
+      Start 11: buffer.lifetime
+11/23 Test #11: buffer.lifetime ..................   Passed    0.00 sec
+      Start 12: buffer.budget
+12/23 Test #12: buffer.budget ....................   Passed    0.00 sec
+      Start 13: buffer.layouts
+13/23 Test #13: buffer.layouts ...................   Passed    0.12 sec
+      Start 14: serialization.values
+14/23 Test #14: serialization.values .............   Passed    0.00 sec
+      Start 15: serialization.uuid
+15/23 Test #15: serialization.uuid ...............   Passed    0.00 sec
+      Start 16: serialization.malformed
+16/23 Test #16: serialization.malformed ..........   Passed    0.00 sec
+      Start 17: serialization.buffer
+17/23 Test #17: serialization.buffer .............   Passed    0.00 sec
+      Start 18: serialization.files
+18/23 Test #18: serialization.files ..............   Passed    0.00 sec
+      Start 19: transaction.composite
+19/23 Test #19: transaction.composite ............   Passed    0.00 sec
+      Start 20: transaction.rollback
+20/23 Test #20: transaction.rollback .............   Passed    0.00 sec
+      Start 21: transaction.history
+21/23 Test #21: transaction.history ..............   Passed    0.00 sec
+      Start 22: transaction.validation
+22/23 Test #22: transaction.validation ...........   Passed    0.00 sec
+      Start 23: transaction.changes
+23/23 Test #23: transaction.changes ..............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 23
+
+Total Test time (real) =   0.16 sec

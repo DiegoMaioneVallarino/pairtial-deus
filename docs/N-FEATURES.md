@@ -32,7 +32,7 @@
 | DFX-F-0023 | Takes: variaciones de parámetros sobre la misma escena | H | M2 | planned |
 | DFX-F-0024 | Contrato de nodo versionado: tipo, versión, esquema, requisitos de memoria | P | M2 | planned |
 | DFX-F-0025 | Núcleo ejecutable sin interfaz gráfica (headless) | H, P | M2 | planned |
-| DFX-F-0026 | Undo/redo transaccional del grafo como diseño de núcleo | F | M2 | planned |
+| DFX-F-0026 | Undo/redo transaccional del grafo como diseño de núcleo | F | M2 | partial |
 | DFX-F-0027 | Sistema global de unidades físicas y escala de escena | F | M2 | planned |
 | DFX-F-0028 | Notas, cajas de red, stickies y puntos de reruta | H | M2 | planned |
 | DFX-F-0029 | Atributos en puntos | H | M3 | planned |

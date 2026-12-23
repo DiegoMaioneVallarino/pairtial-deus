@@ -1,0 +1,11 @@
+build: '0005'
+parent_commit: 'f3979bce5d76cce832e989e0c665836d8db96fa2'
+commit: 'See external BUILD-COMMIT.json'
+status: verified-platform
+feature_ids: [DFX-F-0026]
+spec_ids: [SPEC-006]
+platforms: [Linux]
+results: {debug: '23/23', release: '23/23', asan_ubsan: '23/23'}
+reviewer: null
+approval: null
+deviations: ['Key/value state only; graph integration pending', 'Snapshot history; no durable journal or concurrency', 'Windows and independent review pending']
