@@ -13,6 +13,7 @@ class Graph {
     void publish(State next);
 public:
     explicit Graph(NodeRegistry registry = builtin_node_registry(), std::size_t history_limit=128): registry_(std::move(registry)), limit_(history_limit) {}
+    Result<NodeId> restore_node(NodeId id, std::string_view name, std::uint32_t version=1);
     Result<NodeId> add_node(std::string_view name, std::uint32_t version=1);
     Result<bool> remove_node(NodeId id);
     Result<bool> connect(Edge edge);

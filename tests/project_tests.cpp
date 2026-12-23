@@ -1,0 +1,6 @@
+#include <deusfx/project.hpp>
+#include <iostream>
+#include <stdexcept>
+using namespace deusfx;
+template<class T>T take(Result<T> r){if(auto e=std::get_if<Error>(&r))throw std::runtime_error(e->message);return std::get<T>(std::move(r));}
+int main(int argc,char** argv){try{if(argc!=2)return 1;std::string_view test=argv[1];auto p=take(demo_project());auto bytes=take(encode_project(p));auto q=take(decode_project(bytes));if(test=="roundtrip")return take(encode_project(q))!=bytes||q.target!=p.target||q.graph.edges()!=p.graph.edges();if(test=="malformed")return !std::holds_alternative<Error>(decode_project(bytes+"junk"))||!std::holds_alternative<Error>(decode_project(bytes.substr(0,bytes.size()/2)))||!std::holds_alternative<Error>(decode_project("DFXG2 0 0"));if(test=="cook"){EvaluationSession s;auto a=take(s.run(q.graph,q.target,q.output));auto b=take(s.run(q.graph,q.target,q.output));take(q.graph.set_parameter(q.graph.nodes()[0].id,"value",7.0));auto c=take(s.run(q.graph,q.target,q.output));return std::get<double>(a.value)!=16||a.evaluated_nodes!=6||b.cache_hits!=6||std::get<double>(c.value)!=20||c.evaluated_nodes!=4||c.cache_hits!=2;}if(test=="identity")return !std::holds_alternative<Error>(q.graph.restore_node(q.graph.nodes()[0].id,"core.constant"));return 2;}catch(const std::exception& e){std::cerr<<e.what();return 3;}}

@@ -1,5 +1,5 @@
 # Pairtial DeusFX
-Build 0009 | 0.0.9-dev | Cache & Scheduler
+Build 0010 | 0.0.10-dev | First Procedural Graph
 
 Independent C++20 procedural platform bootstrap. Typed graph editing and demand-driven functional evaluation are available; no graphics yet.
 
@@ -18,7 +18,7 @@ Use `--help` or `--self-test` for other commands. Repeat with `release` for opti
 No external C++ dependencies in this build. Catch2, spdlog and vcpkg integration deferred until approved. CI configuration is provided but hosted CI has not run. License approval pending; do not publish as open source until approved.
 
 ## Data model
-Include `deusfx/data.hpp`. UUIDs support canonical text round trips; strong IDs distinguish node, port, type and asset identities. Value supports ten storage alternatives. TypeRegistry rejects duplicate names and IDs. No persistent project format yet.
+Include `deusfx/data.hpp`. UUIDs support canonical text round trips; strong IDs distinguish node, port, type and asset identities. Value supports ten storage alternatives. TypeRegistry rejects duplicate names and IDs. Limited DFXG1 graph persistence is available.
 
 ## Serialization
 Include `deusfx/serialization.hpp`. DFX1 records support all ten Value alternatives, UUIDs and double buffers. Atomic replacement is separate from encoding. Full project schema and crash durability are not implemented.
@@ -30,7 +30,14 @@ Include `deusfx/transaction.hpp`. Commit a batch of key/value edits atomically, 
 Include `deusfx/node_registry.hpp`. Four built-in descriptors with stable operator and port IDs, explicit versions, typed ports and parameter defaults. Contracts are metadata only; execution is provided separately by the evaluator.
 
 ## Graph evaluation
-Include `deusfx/evaluator.hpp`. Call `evaluate(graph, node_id, output_port_id)` to execute the required ancestors and return a typed value and node count. Four built-in implementations are registered by operator ID and version. Custom callbacks must honor pure deterministic functional contracts. No persistent cache, cancellation, parallel execution or cross-platform floating-point reproducibility guarantee yet.
+Include `deusfx/evaluator.hpp`. Call `evaluate(graph, node_id, output_port_id)` to execute the required ancestors and return a typed value and node count. Four built-in implementations are registered by operator ID and version. Custom callbacks must honor pure deterministic functional contracts. No cross-process cache, parallel execution or cross-platform floating-point reproducibility guarantee yet.
 
 ## Incremental evaluation
 Use `EvaluationSession::run` for session-local canonical-value caching, LRU eviction, execution counts and cooperative cancellation. Serial only; budget is encoded payload bytes, not total heap usage.
+
+## Procedural CLI
+
+`deusfx-cli demo demo.dfxg` creates a sample graph. `deusfx-cli inspect demo.dfxg` lists node UUIDs and edge count. `deusfx-cli run demo.dfxg` cooks twice; optionally append the first node UUID, `value 7` to cook again with an in-memory override. DFXG1 is a provisional built-in-only graph format, not a full project schema.
+
+### Build 0011
+Point geometry container (`deusfx/geometry.hpp`): stable IDs, finite positions, typed point attributes, defaults, removal and bounds. Standalone CPU reference model; topology and graph integration pending.

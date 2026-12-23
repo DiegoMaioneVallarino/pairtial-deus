@@ -35,12 +35,12 @@
 | DFX-F-0026 | Undo/redo transaccional del grafo como diseño de núcleo | F | M2 | partial |
 | DFX-F-0027 | Sistema global de unidades físicas y escala de escena | F | M2 | planned |
 | DFX-F-0028 | Notas, cajas de red, stickies y puntos de reruta | H | M2 | planned |
-| DFX-F-0029 | Atributos en puntos | H | M3 | planned |
+| DFX-F-0029 | Atributos en puntos | H | M3 | partial |
 | DFX-F-0030 | Atributos en vértices (por esquina) | H | M3 | planned |
 | DFX-F-0031 | Atributos en primitivas | H | M3 | planned |
 | DFX-F-0032 | Atributos globales (detail) | H | M3 | planned |
 | DFX-F-0033 | Aristas como dominio explícito de atributos | P | M3 | planned |
-| DFX-F-0034 | Tipos de atributo: float, int, vector, matriz, string, arrays y diccionarios | H | M3 | planned |
+| DFX-F-0034 | Tipos de atributo: float, int, vector, matriz, string, arrays y diccionarios | H | M3 | partial |
 | DFX-F-0035 | Grupos de puntos, vértices, primitivas y aristas | H | M3 | planned |
 | DFX-F-0036 | Primitivas mixtas: polígonos, NURBS, Bézier, polilíneas, cuádricas, tetraedros, volúmenes, VDB | H | M3 | planned |
 | DFX-F-0037 | Packed primitives y packed disk primitives (instanciación ligera) | H | M3 | planned |
@@ -76,7 +76,7 @@
 | DFX-F-0067 | Jitter, sort y resample | H | M3 | planned |
 | DFX-F-0068 | Grupos por rango, normal, bounds, expresión; expand, combine, promote | H | M3 | planned |
 | DFX-F-0069 | Blast, split, connectivity, partition | H | M3 | planned |
-| DFX-F-0070 | Atributos: create, delete, rename, copy, transfer, promote, randomize, noise, blur, adjust, fade | H | M3 | planned |
+| DFX-F-0070 | Atributos: create, delete, rename, copy, transfer, promote, randomize, noise, blur, adjust, fade | H | M3 | partial |
 | DFX-F-0071 | Atributos desde mapas, volúmenes y piezas | H | M3 | planned |
 | DFX-F-0072 | Caché y tiempo: File Cache, TimeShift, TimeBlend, Trail | H | M3 | planned |
 | DFX-F-0073 | Fractura y split Voronoi | H | M3 | planned |
@@ -740,7 +740,7 @@
 | DFX-F-0731 | C ABI ownership and compatibility contract | DFX | M13 | planned |
 | DFX-F-0732 | Canonical cache key and temporal dependency separation | DFX | M2 | planned |
 | DFX-F-0733 | Clean-room provenance and dependency license audit | DFX | M0 | planned |
-| DFX-F-0734 | Headless CLI bootstrap and diagnostics | DFX | M0 | verified-linux-debug |
+| DFX-F-0734 | Headless CLI bootstrap and diagnostics | DFX | M0 | verified-platform |
 | DFX-F-0735 | Windows ARM64 and mobile runtime feasibility | DFX | M13 | planned |
 | DFX-F-0736 | Versioned project schema and atomic writes | DFX | M1 | partial |
 | DFX-F-0737 | Stable built-in type IDs across sessions | DFX | M1 | planned |

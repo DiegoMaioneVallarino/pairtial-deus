@@ -17,7 +17,9 @@ Build 0001: bootstrap, CLI, errors/logging; prior report 5/5 Debug and Release. 
 | 0007 | Graph engine | 0005,0006 | SPEC-007; typed connections, cycle rejection | Linux verified; transaction integration partial |
 | 0008 | Evaluator | 0007 | SPEC-008; deterministic DAG evaluation, diagnostics | Linux verified; cache and cancellation pending |
 | 0009 | Cache/scheduler | 0008 | SPEC-009; incremental invalidation, cancellation, bounded cache | Linux verified; serial session, parallel scheduler and hash keys pending |
-| 0010 | First procedural graph | 0009 | CLI computes (5+3)*2=16; edit input, verify selective recook and persistence | planned |
+| 0010 | First procedural graph | 0009 | CLI computes (5+3)*2=16; edit input, verify selective recook and persistence | Linux verified; limited built-in graph format |
+
+| 0011 | Geometry data model | 0002,0010 | Point IDs, typed attributes, bounds, validation | Linux verified; topology and graph integration pending |
 
 ## Milestones (engineering sequence, not calendar promises)
 | Phase | Target | Work packages | Exit gate |
@@ -74,3 +76,15 @@ Every build ships a real commit, parent ID, commit message and Git bundle or equ
 ### Build 0009 verification
 
 Linux Debug, Release and Clang ASan/UBSan: 45/45 each. Initial eviction test failed in all three because 100 bytes fit three entries; corrected fixture to 75 bytes. Cold 6 executions; warm 6 hits; edit 4 executions and 2 hits; undo 6 hits. Canonical full keys include node identity, operator identity/version, input values, parameters and output schema; session owns registry snapshot. LRU budget counts encoded payload only, not heap overhead. Cancellation is cooperative between operators. Serial topological scheduling only; no hash/Merkle keys, environment fingerprint, parallel scheduler, or independent review. SPEC-009 partial. Windows/macOS and remote CI pending.
+
+### Build 0010 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 50/50 each. Initial Clang compilation rejected implicit initialization of explicit Graph constructor; fixed and reran all configurations. DFXG1 stores built-in operator versions, node UUIDs, parameters, edges and target; load validates graph and preserves IDs. CLI demo, inspect and run exercise disk round-trip and cold/warm/edited evaluation (16/16/20; 6/0/4 executions). Limits: 1024 nodes, 4096 edges, 64 MiB input; real-valued CLI overrides are session-only; loaded graph has history disabled. No migrations, custom operators, full project assets, parallel scheduler or independent review. Windows/macOS, remote CI, license and maintainer acceptance pending. Initial ten-build queue verified locally; milestones not formally accepted.
+
+### Proposed next build
+
+0012: geometry topology (M3), polygon connectivity and validation; retain outstanding M0-M2 gates.
+
+### Build 0011 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 56/56 each. Geometry supports stable point UUIDs, finite double positions, typed Value columns, defaults, removal alignment, bounds and copy isolation. P reserved for positions. Linear lookup and full copies on insertion/removal; no aligned storage integration, topology, graph Value integration, persistence, memory budget or independent review. Allocation exceptions may propagate. Windows/macOS, remote CI and maintainer acceptance pending. Existing compiler warnings remain.
