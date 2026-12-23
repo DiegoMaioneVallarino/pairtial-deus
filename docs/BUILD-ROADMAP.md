@@ -105,3 +105,11 @@ Linux Debug, Release and Clang ASan/UBSan: 67/67 each. Initial compilation timed
 ### Proposed next build
 
 0014: geometry operators, affine transforms and validation.
+
+### Build 0014 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 73/73 each. Initial builds interrupted by timeout, resumed successfully. Position-only affine transforms, translation, axis-angle rotation, pivot scaling, identity and attribute preservation. Row-major matrices, column vectors, radians. Negative and zero scales allowed; winding and directional attributes unchanged. Reject nonfinite results and projective matrices. Copy-based implementation with linear point lookup; no graph integration, independent review, Windows/macOS or remote CI. DFX-F-0049 partial.
+
+### Proposed next build
+
+0015: geometry attribute operations.
