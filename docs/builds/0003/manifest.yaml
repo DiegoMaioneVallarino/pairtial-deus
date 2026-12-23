@@ -1,0 +1,13 @@
+build: '0003'
+parent_commit: '9c90f5192da3ac7e839f845d6bcb5dc75f674e51'
+parent_sha256: '3bedf01c7da2de08880c82a7c204a84896b7c22f3c6215ab66093b909612d125'
+commit: 'See external BUILD-COMMIT.json in delivery envelope'
+status: verified-platform
+feature_ids: [DFX-F-0716, DFX-F-0717]
+spec_ids: [SPEC-004]
+platforms: [Linux]
+results: {debug: '13/13', release: '13/13', asan_ubsan: '13/13'}
+reviewer: null
+approval: null
+known_failures: []
+deviations: ['Imported parent snapshot; original remote history unavailable', 'Independent reviewer and Windows pending', 'Memory accounting requires external synchronization']

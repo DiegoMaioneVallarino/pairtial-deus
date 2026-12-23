@@ -1,0 +1,2 @@
+# ADR 0003: Buffer ownership and build delivery
+Fixed-size aligned CPU storage, move-only owners, shared lifetime read-only views, mutation prohibited while views exist. Budget accounting is payload-only and externally synchronized. Exceptions report bounds and allocation failures. Delivery includes a Git bundle and commit metadata outside the committed tree to avoid self-referential commit hashes. Future builds must preserve actual ancestry; imported baseline is not claimed to be original remote history.

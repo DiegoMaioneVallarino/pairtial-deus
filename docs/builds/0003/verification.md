@@ -1,0 +1,1 @@
+Fresh extracted source, Linux: debug and release presets and separate ASan/UBSan configuration passed 13/13 each. Raw commands and output in logs; benchmark is a single illustrative run, not a performance gate. Independent verifier and maintainer acceptance pending.

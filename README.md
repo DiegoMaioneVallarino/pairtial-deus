@@ -1,5 +1,5 @@
 # Pairtial DeusFX
-Build 0002 | 0.0.2-dev | Core Data Model
+Build 0003 | 0.0.3-dev | Memory & Buffer Engine
 
 Independent C++20 procedural platform bootstrap. No graphics or graph runtime yet.
 

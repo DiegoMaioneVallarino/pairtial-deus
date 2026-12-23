@@ -1,0 +1,1 @@
+Self-review only. No external dependencies added. Windows, CI, independent review, remote ancestry and build manager compatibility remain unverified. SPEC-004 platform evidence recorded, not formal acceptance.
