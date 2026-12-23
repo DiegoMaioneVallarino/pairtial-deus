@@ -1,0 +1,11 @@
+build: '0008'
+parent_commit: '9e9cc09a865efb7baca75036bb7e00a71edd7d29'
+commit: 'See external BUILD-COMMIT.json'
+status: verified-platform
+feature_ids: [DFX-F-0001]
+spec_ids: [SPEC-008]
+platforms: [Linux]
+results: {debug: '40/40', release: '40/40', asan_ubsan: '40/40'}
+reviewer: null
+approval: null
+deviations: ['Functional pure deterministic domain only', 'Cache and cancellation pending', 'Independent review pending']

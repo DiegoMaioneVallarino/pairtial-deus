@@ -745,3 +745,5 @@
 | DFX-F-0736 | Versioned project schema and atomic writes | DFX | M1 | partial |
 | DFX-F-0737 | Stable built-in type IDs across sessions | DFX | M1 | planned |
 | DFX-F-0738 | Resource cancellation and bounded execution | DFX | M2 | planned |
+
+Build 0008 evidence: DFX-F-0001 remains partial; demand-driven functional execution verified on Linux, persistent incremental cache pending. See builds/0008/verification.md.

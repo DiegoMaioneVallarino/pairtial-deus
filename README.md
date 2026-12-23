@@ -1,7 +1,7 @@
 # Pairtial DeusFX
-Build 0007 | 0.0.7-dev | Graph Engine
+Build 0008 | 0.0.8-dev | Graph Evaluator
 
-Independent C++20 procedural platform bootstrap. Typed graph editing is available; no graphics or graph evaluation yet.
+Independent C++20 procedural platform bootstrap. Typed graph editing and demand-driven functional evaluation are available; no graphics yet.
 
 ## Build
 Install CMake 3.25+, Ninja and a C++20 compiler with syncstream support. On Windows use a Visual Studio Developer PowerShell with MSVC.
@@ -27,4 +27,7 @@ Include `deusfx/serialization.hpp`. DFX1 records support all ten Value alternati
 Include `deusfx/transaction.hpp`. Commit a batch of key/value edits atomically, undo or redo it, and inspect the last touched keys. A missing optional value deletes a key. History is bounded by entry count; state snapshots are in memory only. Single-threaded use; validators must not mutate the engine. Graph integration remains pending.
 
 ## Node registry
-Include `deusfx/node_registry.hpp`. Four built-in descriptors with stable operator and port IDs, explicit versions, typed ports and parameter defaults. Contracts are metadata only; no evaluation or graph instances yet.
+Include `deusfx/node_registry.hpp`. Four built-in descriptors with stable operator and port IDs, explicit versions, typed ports and parameter defaults. Contracts are metadata only; execution is provided separately by the evaluator.
+
+## Graph evaluation
+Include `deusfx/evaluator.hpp`. Call `evaluate(graph, node_id, output_port_id)` to execute the required ancestors and return a typed value and node count. Four built-in implementations are registered by operator ID and version. Custom callbacks must honor pure deterministic functional contracts. No persistent cache, cancellation, parallel execution or cross-platform floating-point reproducibility guarantee yet.
