@@ -1,0 +1,2 @@
+# ADR 0006 — Node registry
+Stable operator IDs distinct from node instance IDs; explicit positive integer versions. Built-in IDs are fixed constants. Ports use ValueKind for now, not extensible TypeId. Registry returns copies and lists in name/version order. Contracts are declarative, not enforced by a runtime. No concurrent registration or plugin ABI. Graph instances must scope descriptor port IDs by node instance. Names are lowercase ASCII identifiers. Review pending.

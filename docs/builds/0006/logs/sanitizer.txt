@@ -1,0 +1,93 @@
+-- The CXX compiler identification is Clang 17.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/swift/usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/b6/out/sanitizer
+[1/22] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/core.cpp.o
+[2/22] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/data.cpp.o
+[3/22] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/serialization.cpp.o
+[4/22] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/node_registry.cpp.o
+[5/22] Building CXX object engine/core/CMakeFiles/deusfx_core.dir/src/transaction.cpp.o
+[6/22] Building CXX object CMakeFiles/deusfx_buffer_bench.dir/benchmarks/buffer_bench.cpp.o
+[7/22] Building CXX object apps/deusfx-cli/CMakeFiles/deusfx-cli.dir/main.cpp.o
+[8/22] Linking CXX static library engine/core/libdeusfx_core.a
+[9/22] Building CXX object tests/CMakeFiles/deusfx_core_tests.dir/core_tests.cpp.o
+[10/22] Building CXX object tests/CMakeFiles/deusfx_buffer_tests.dir/buffer_tests.cpp.o
+[11/22] Building CXX object tests/CMakeFiles/deusfx_data_tests.dir/data_tests.cpp.o
+[12/22] Linking CXX executable deusfx_buffer_bench
+[13/22] Linking CXX executable apps/deusfx-cli/deusfx-cli
+[14/22] Building CXX object tests/CMakeFiles/deusfx_transaction_tests.dir/transaction_tests.cpp.o
+[15/22] Linking CXX executable tests/deusfx_core_tests
+[16/22] Linking CXX executable tests/deusfx_data_tests
+[17/22] Linking CXX executable tests/deusfx_buffer_tests
+[18/22] Linking CXX executable tests/deusfx_transaction_tests
+[19/22] Building CXX object tests/CMakeFiles/deusfx_serialization_tests.dir/serialization_tests.cpp.o
+[20/22] Linking CXX executable tests/deusfx_serialization_tests
+[21/22] Building CXX object tests/CMakeFiles/deusfx_node_tests.dir/node_tests.cpp.o
+[22/22] Linking CXX executable tests/deusfx_node_tests
+Internal ctest changing into directory: /mnt/data/b6/out/sanitizer
+Test project /mnt/data/b6/out/sanitizer
+      Start  1: core.unit
+ 1/28 Test  #1: core.unit ........................   Passed    0.01 sec
+      Start  2: cli.version
+ 2/28 Test  #2: cli.version ......................   Passed    0.01 sec
+      Start  3: cli.help
+ 3/28 Test  #3: cli.help .........................   Passed    0.01 sec
+      Start  4: cli.self_test
+ 4/28 Test  #4: cli.self_test ....................   Passed    0.01 sec
+      Start  5: cli.invalid
+ 5/28 Test  #5: cli.invalid ......................   Passed    0.01 sec
+      Start  6: data.uuid
+ 6/28 Test  #6: data.uuid ........................   Passed    0.01 sec
+      Start  7: data.ids
+ 7/28 Test  #7: data.ids .........................   Passed    0.01 sec
+      Start  8: data.values
+ 8/28 Test  #8: data.values ......................   Passed    0.01 sec
+      Start  9: data.registry
+ 9/28 Test  #9: data.registry ....................   Passed    0.01 sec
+      Start 10: buffer.bounds
+10/28 Test #10: buffer.bounds ....................   Passed    0.01 sec
+      Start 11: buffer.lifetime
+11/28 Test #11: buffer.lifetime ..................   Passed    0.01 sec
+      Start 12: buffer.budget
+12/28 Test #12: buffer.budget ....................   Passed    0.01 sec
+      Start 13: buffer.layouts
+13/28 Test #13: buffer.layouts ...................   Passed    0.25 sec
+      Start 14: serialization.values
+14/28 Test #14: serialization.values .............   Passed    0.01 sec
+      Start 15: serialization.uuid
+15/28 Test #15: serialization.uuid ...............   Passed    0.01 sec
+      Start 16: serialization.malformed
+16/28 Test #16: serialization.malformed ..........   Passed    0.01 sec
+      Start 17: serialization.buffer
+17/28 Test #17: serialization.buffer .............   Passed    0.01 sec
+      Start 18: serialization.files
+18/28 Test #18: serialization.files ..............   Passed    0.01 sec
+      Start 19: transaction.composite
+19/28 Test #19: transaction.composite ............   Passed    0.01 sec
+      Start 20: transaction.rollback
+20/28 Test #20: transaction.rollback .............   Passed    0.01 sec
+      Start 21: transaction.history
+21/28 Test #21: transaction.history ..............   Passed    0.01 sec
+      Start 22: transaction.validation
+22/28 Test #22: transaction.validation ...........   Passed    0.01 sec
+      Start 23: transaction.changes
+23/28 Test #23: transaction.changes ..............   Passed    0.01 sec
+      Start 24: node.builtins
+24/28 Test #24: node.builtins ....................   Passed    0.01 sec
+      Start 25: node.versions
+25/28 Test #25: node.versions ....................   Passed    0.01 sec
+      Start 26: node.ports
+26/28 Test #26: node.ports .......................   Passed    0.01 sec
+      Start 27: node.parameters
+27/28 Test #27: node.parameters ..................   Passed    0.01 sec
+      Start 28: node.contracts
+28/28 Test #28: node.contracts ...................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 28
+
+Total Test time (real) =   0.49 sec

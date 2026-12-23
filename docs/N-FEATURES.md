@@ -30,7 +30,7 @@
 | DFX-F-0021 | Generación de variantes mediante semillas | H | M2 | planned |
 | DFX-F-0022 | Parámetros añadidos por el usuario (spare parameters) | H | M2 | planned |
 | DFX-F-0023 | Takes: variaciones de parámetros sobre la misma escena | H | M2 | planned |
-| DFX-F-0024 | Contrato de nodo versionado: tipo, versión, esquema, requisitos de memoria | P | M2 | planned |
+| DFX-F-0024 | Contrato de nodo versionado: tipo, versión, esquema, requisitos de memoria | P | M2 | partial |
 | DFX-F-0025 | Núcleo ejecutable sin interfaz gráfica (headless) | H, P | M2 | planned |
 | DFX-F-0026 | Undo/redo transaccional del grafo como diseño de núcleo | F | M2 | partial |
 | DFX-F-0027 | Sistema global de unidades físicas y escala de escena | F | M2 | planned |

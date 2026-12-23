@@ -1,5 +1,5 @@
 # Pairtial DeusFX
-Build 0005 | 0.0.5-dev | Transaction Engine
+Build 0006 | 0.0.6-dev | Node Registry
 
 Independent C++20 procedural platform bootstrap. No graphics or graph runtime yet.
 
@@ -25,3 +25,6 @@ Include `deusfx/serialization.hpp`. DFX1 records support all ten Value alternati
 
 ## Transactions
 Include `deusfx/transaction.hpp`. Commit a batch of key/value edits atomically, undo or redo it, and inspect the last touched keys. A missing optional value deletes a key. History is bounded by entry count; state snapshots are in memory only. Single-threaded use; validators must not mutate the engine. Graph integration remains pending.
+
+## Node registry
+Include `deusfx/node_registry.hpp`. Four built-in descriptors with stable operator and port IDs, explicit versions, typed ports and parameter defaults. Contracts are metadata only; no evaluation or graph instances yet.

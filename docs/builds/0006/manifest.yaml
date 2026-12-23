@@ -1,0 +1,11 @@
+build: '0006'
+parent_commit: 'e69ff82a1d69663c91046c1dfa081c6ef5583b40'
+commit: 'See external BUILD-COMMIT.json'
+status: verified-platform
+feature_ids: [DFX-F-0024]
+spec_ids: [SPEC-003, SPEC-007]
+platforms: [Linux]
+results: {debug: '28/28', release: '28/28', asan_ubsan: '28/28'}
+reviewer: null
+approval: null
+deviations: ['Metadata only; no evaluator or graph', 'ValueKind only; no extensible port types', 'Independent review and other platforms pending']

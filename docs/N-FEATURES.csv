@@ -22,7 +22,7 @@ DFX-F-0020,Reproducibilidad determinista con semillas,"H, P",M2,planned,,,,
 DFX-F-0021,Generación de variantes mediante semillas,H,M2,planned,,,,
 DFX-F-0022,Parámetros añadidos por el usuario (spare parameters),H,M2,planned,,,,
 DFX-F-0023,Takes: variaciones de parámetros sobre la misma escena,H,M2,planned,,,,
-DFX-F-0024,"Contrato de nodo versionado: tipo, versión, esquema, requisitos de memoria",P,M2,planned,,,,
+DFX-F-0024,"Contrato de nodo versionado: tipo, versión, esquema, requisitos de memoria",P,M2,partial,,0006,node.builtins; node.versions; node.ports; node.parameters; node.contracts (Linux),Stable versioned descriptors and typed schemas; runtime contract enforcement pending
 DFX-F-0025,Núcleo ejecutable sin interfaz gráfica (headless),"H, P",M2,planned,,,,
 DFX-F-0026,Undo/redo transaccional del grafo como diseño de núcleo,F,M2,partial,,0005,docs/builds/0005/verification.md,
 DFX-F-0027,Sistema global de unidades físicas y escala de escena,F,M2,planned,,,,
