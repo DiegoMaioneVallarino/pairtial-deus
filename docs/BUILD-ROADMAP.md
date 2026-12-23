@@ -18,8 +18,9 @@ Build 0001: bootstrap, CLI, errors/logging; prior report 5/5 Debug and Release. 
 | 0008 | Evaluator | 0007 | SPEC-008; deterministic DAG evaluation, diagnostics | Linux verified; cache and cancellation pending |
 | 0009 | Cache/scheduler | 0008 | SPEC-009; incremental invalidation, cancellation, bounded cache | Linux verified; serial session, parallel scheduler and hash keys pending |
 | 0010 | First procedural graph | 0009 | CLI computes (5+3)*2=16; edit input, verify selective recook and persistence | Linux verified; limited built-in graph format |
-
 | 0011 | Geometry data model | 0002,0010 | Point IDs, typed attributes, bounds, validation | Linux verified; topology and graph integration pending |
+
+| 0012 | Geometry topology | 0011 | Polygon identities, corners, edge incidence, cube and invalid references | Linux verified; geometric validity and graph integration pending |
 
 ## Milestones (engineering sequence, not calendar promises)
 | Phase | Target | Work packages | Exit gate |
@@ -88,3 +89,11 @@ Linux Debug, Release and Clang ASan/UBSan: 50/50 each. Initial Clang compilation
 ### Build 0011 verification
 
 Linux Debug, Release and Clang ASan/UBSan: 56/56 each. Geometry supports stable point UUIDs, finite double positions, typed Value columns, defaults, removal alignment, bounds and copy isolation. P reserved for positions. Linear lookup and full copies on insertion/removal; no aligned storage integration, topology, graph Value integration, persistence, memory budget or independent review. Allocation exceptions may propagate. Windows/macOS, remote CI and maintainer acceptance pending. Existing compiler warnings remain.
+
+### Build 0012 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 62/62 each. Initial build interrupted by execution timeout; resumed successfully. Polygon corner IDs, primitive IDs, derived undirected edges with directed uses, adjacency, referenced point removal rejection, copy isolation and nonmanifold incidence tested. Cube: 8 points, 6 quads, 12 edges, two uses per edge. Structural validation only; no geometric degeneracy, self-intersection, winding or manifold enforcement. Edge lookup is quadratic in corner count in worst case; no persistent edge IDs, corner attributes, topology correspondence, graph integration or independent review. Windows/macOS, CI, license and maintainer approval pending.
+
+### Proposed next build
+
+0013: primitive generators (M3), box, grid and sphere with validated parameters and topology.

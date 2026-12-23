@@ -41,3 +41,6 @@ Use `EvaluationSession::run` for session-local canonical-value caching, LRU evic
 
 ### Build 0011
 Point geometry container (`deusfx/geometry.hpp`): stable IDs, finite positions, typed point attributes, defaults, removal and bounds. Standalone CPU reference model; topology and graph integration pending.
+
+### Build 0012
+Geometry now supports polygon primitives with stable primitive and corner IDs, derived undirected edges and directed incidence, adjacency queries and structural validation. Referenced points cannot be removed until their polygons are removed. Nonmanifold topology is representable; geometric validity is not guaranteed.

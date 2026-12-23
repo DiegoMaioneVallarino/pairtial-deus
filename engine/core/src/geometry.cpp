@@ -25,6 +25,7 @@ Result<int> Geometry::set_position(PointId id, Vec3 p) {
 }
 Result<int> Geometry::remove_point(PointId id) {
     auto i=index(id); if(!i) return invalid("unknown point");
+    if(!incident_polygons(id).empty()) return invalid("point referenced by polygon");
     auto points=points_; auto attributes=attributes_;
     points.erase(points.begin()+*i);
     for(auto& [name,a]:attributes) a.values.erase(a.values.begin()+*i);
@@ -48,9 +49,56 @@ std::optional<Bounds3> Geometry::bounds() const noexcept {
         b.max={std::max(b.max.x,p.position.x),std::max(b.max.y,p.position.y),std::max(b.max.z,p.position.z)};
     } return b;
 }
+Result<PrimitiveId> Geometry::add_polygon(const std::vector<PointId>& points, PrimitiveId id) {
+    if(points.size()<3 || id.value==Uuid{}) return invalid("invalid polygon");
+    for(const auto& p:polygons_) if(p.id==id) return invalid("duplicate primitive");
+    std::unordered_set<PointId,IdHash<PointTag>> seen;
+    std::unordered_set<VertexId,IdHash<VertexTag>> vertices;
+    for(const auto& p:polygons_) for(const auto& v:p.vertices) vertices.insert(v.id);
+    Polygon p{id,{}};
+    for(auto point:points) {
+        if(!index(point)||!seen.insert(point).second) return invalid("unknown or repeated polygon point");
+        auto v=VertexId::random();
+        if(v.value==Uuid{}||!vertices.insert(v).second) return invalid("vertex identity collision");
+        p.vertices.push_back({v,point});
+    }
+    polygons_.push_back(std::move(p)); return id;
+}
+Result<int> Geometry::remove_polygon(PrimitiveId id) {
+    auto it=std::find_if(polygons_.begin(),polygons_.end(),[&](const auto& p){return p.id==id;});
+    if(it==polygons_.end()) return invalid("unknown primitive");
+    polygons_.erase(it); return 0;
+}
+std::vector<GeometryEdge> Geometry::edges() const {
+    std::vector<GeometryEdge> result;
+    for(const auto& p:polygons_) for(std::size_t i=0;i<p.vertices.size();++i) {
+        const auto& a=p.vertices[i]; const auto& b=p.vertices[(i+1)%p.vertices.size()];
+        auto it=std::find_if(result.begin(),result.end(),[&](const auto& e){return (e.a==a.point&&e.b==b.point)||(e.a==b.point&&e.b==a.point);});
+        EdgeUse use{p.id,a.id,b.id};
+        if(it==result.end()) result.push_back({a.point,b.point,{use}}); else it->uses.push_back(use);
+    }
+    return result;
+}
+std::vector<PrimitiveId> Geometry::incident_polygons(PointId id) const {
+    std::vector<PrimitiveId> result;
+    for(const auto& p:polygons_) if(std::any_of(p.vertices.begin(),p.vertices.end(),[&](const auto& v){return v.point==id;})) result.push_back(p.id);
+    return result;
+}
+std::vector<PointId> Geometry::adjacent_points(PointId id) const {
+    std::vector<PointId> result;
+    for(const auto& e:edges()) { if(e.a==id) result.push_back(e.b); else if(e.b==id) result.push_back(e.a); }
+    return result;
+}
 bool Geometry::valid() const {
     std::unordered_set<PointId,IdHash<PointTag>> ids;
     for(const auto& p:points_) if(!finite(p.position)||p.id.value==Uuid{}||!ids.insert(p.id).second) return false;
+    std::unordered_set<PrimitiveId,IdHash<PrimitiveTag>> primitives;
+    std::unordered_set<VertexId,IdHash<VertexTag>> vertices;
+    for(const auto& p:polygons_) {
+        if(p.id.value==Uuid{}||!primitives.insert(p.id).second||p.vertices.size()<3) return false;
+        std::unordered_set<PointId,IdHash<PointTag>> seen;
+        for(const auto& v:p.vertices) if(v.id.value==Uuid{}||!vertices.insert(v.id).second||!ids.contains(v.point)||!seen.insert(v.point).second) return false;
+    }
     for(const auto& [name,a]:attributes_) {
         if(name.empty()||name=="P"||a.values.size()!=points_.size()) return false;
         for(const auto& v:a.values) if(kind(v)!=kind(a.default_value)) return false;

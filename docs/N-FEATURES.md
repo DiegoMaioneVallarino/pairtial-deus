@@ -42,7 +42,7 @@
 | DFX-F-0033 | Aristas como dominio explícito de atributos | P | M3 | planned |
 | DFX-F-0034 | Tipos de atributo: float, int, vector, matriz, string, arrays y diccionarios | H | M3 | partial |
 | DFX-F-0035 | Grupos de puntos, vértices, primitivas y aristas | H | M3 | planned |
-| DFX-F-0036 | Primitivas mixtas: polígonos, NURBS, Bézier, polilíneas, cuádricas, tetraedros, volúmenes, VDB | H | M3 | planned |
+| DFX-F-0036 | Primitivas mixtas: polígonos, NURBS, Bézier, polilíneas, cuádricas, tetraedros, volúmenes, VDB | H | M3 | partial |
 | DFX-F-0037 | Packed primitives y packed disk primitives (instanciación ligera) | H | M3 | planned |
 | DFX-F-0038 | Agent primitives para multitudes | H | M3 | planned |
 | DFX-F-0039 | Almacenamiento Structure of Arrays, tipado, con copy-on-write | P | M3 | planned |
@@ -75,7 +75,7 @@
 | DFX-F-0066 | Array, copy and transform | H | M3 | planned |
 | DFX-F-0067 | Jitter, sort y resample | H | M3 | planned |
 | DFX-F-0068 | Grupos por rango, normal, bounds, expresión; expand, combine, promote | H | M3 | planned |
-| DFX-F-0069 | Blast, split, connectivity, partition | H | M3 | planned |
+| DFX-F-0069 | Blast, split, connectivity, partition | H | M3 | partial |
 | DFX-F-0070 | Atributos: create, delete, rename, copy, transfer, promote, randomize, noise, blur, adjust, fade | H | M3 | partial |
 | DFX-F-0071 | Atributos desde mapas, volúmenes y piezas | H | M3 | planned |
 | DFX-F-0072 | Caché y tiempo: File Cache, TimeShift, TimeBlend, Trail | H | M3 | planned |

@@ -2,7 +2,7 @@
 #include <sstream>
 int main() {
     using namespace deusfx;
-    if (version() != "0.0.11-dev") return 1;
+    if (version() != "0.0.12-dev") return 1;
     if (!std::holds_alternative<int>(self_check())) return 2;
     Result<int> error = Error{ErrorCode::invalid_argument, "invalid"};
     if (std::get<Error>(error).code != ErrorCode::invalid_argument) return 3;
