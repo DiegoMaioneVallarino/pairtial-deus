@@ -1,5 +1,5 @@
 # Pairtial DeusFX
-Build 0008 | 0.0.8-dev | Graph Evaluator
+Build 0009 | 0.0.9-dev | Cache & Scheduler
 
 Independent C++20 procedural platform bootstrap. Typed graph editing and demand-driven functional evaluation are available; no graphics yet.
 
@@ -31,3 +31,6 @@ Include `deusfx/node_registry.hpp`. Four built-in descriptors with stable operat
 
 ## Graph evaluation
 Include `deusfx/evaluator.hpp`. Call `evaluate(graph, node_id, output_port_id)` to execute the required ancestors and return a typed value and node count. Four built-in implementations are registered by operator ID and version. Custom callbacks must honor pure deterministic functional contracts. No persistent cache, cancellation, parallel execution or cross-platform floating-point reproducibility guarantee yet.
+
+## Incremental evaluation
+Use `EvaluationSession::run` for session-local canonical-value caching, LRU eviction, execution counts and cooperative cancellation. Serial only; budget is encoded payload bytes, not total heap usage.

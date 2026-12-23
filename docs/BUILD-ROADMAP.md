@@ -16,7 +16,7 @@ Build 0001: bootstrap, CLI, errors/logging; prior report 5/5 Debug and Release. 
 | 0006 | Node registry | 0002 | typed descriptors, stable IDs, duplicate rejection | Linux verified; independent review pending |
 | 0007 | Graph engine | 0005,0006 | SPEC-007; typed connections, cycle rejection | Linux verified; transaction integration partial |
 | 0008 | Evaluator | 0007 | SPEC-008; deterministic DAG evaluation, diagnostics | Linux verified; cache and cancellation pending |
-| 0009 | Cache/scheduler | 0008 | SPEC-009; incremental invalidation, cancellation, bounded cache | planned |
+| 0009 | Cache/scheduler | 0008 | SPEC-009; incremental invalidation, cancellation, bounded cache | Linux verified; serial session, parallel scheduler and hash keys pending |
 | 0010 | First procedural graph | 0009 | CLI computes (5+3)*2=16; edit input, verify selective recook and persistence | planned |
 
 ## Milestones (engineering sequence, not calendar promises)
@@ -70,3 +70,7 @@ Status vocabulary: planned, in-progress, implemented-unverified, partial, verifi
 
 ## Git delivery rule (Build 0003 onward)
 Every build ships a real commit, parent ID, commit message and Git bundle or equivalent history-preserving artifact. External delivery metadata binds the commit to archive hashes; do not embed a commit's own hash in its tracked content. Never push or rewrite remote history without authorization. Imported baselines must be identified as such.
+
+### Build 0009 verification
+
+Linux Debug, Release and Clang ASan/UBSan: 45/45 each. Initial eviction test failed in all three because 100 bytes fit three entries; corrected fixture to 75 bytes. Cold 6 executions; warm 6 hits; edit 4 executions and 2 hits; undo 6 hits. Canonical full keys include node identity, operator identity/version, input values, parameters and output schema; session owns registry snapshot. LRU budget counts encoded payload only, not heap overhead. Cancellation is cooperative between operators. Serial topological scheduling only; no hash/Merkle keys, environment fingerprint, parallel scheduler, or independent review. SPEC-009 partial. Windows/macOS and remote CI pending.

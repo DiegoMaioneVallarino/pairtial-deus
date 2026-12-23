@@ -1,8 +1,8 @@
 ﻿id,feature,origin,proposed_milestone,status,owner,build,evidence,acceptance
-DFX-F-0001,Grafo dirigido de nodos con evaluación bajo demanda (cooking),H,M2,partial,,0008,docs/builds/0008/verification.md,Demand-driven pipeline yields 16; changed input yields 20; unrelated nodes skipped; incremental caching pending
-DFX-F-0002,Invalidación incremental: solo se recalculan los nodos dependientes,H,M2,planned,,,,
-DFX-F-0003,Caché de resultados por nodo con claves hash,"H, P",M2,planned,,,,
-DFX-F-0004,Evaluación perezosa: solo se computa lo que pide la salida visible,H,M2,planned,,,,
+DFX-F-0001,Grafo dirigido de nodos con evaluación bajo demanda (cooking),H,M2,partial,,0009,tests/eval_tests.cpp; build 0009 verification in roadmap,Cold 6 executions; warm 6 hits; edited 4 executions and 2 hits; bounded LRU; serial session only; hash keys and parallel scheduling pending
+DFX-F-0002,Invalidación incremental: solo se recalculan los nodos dependientes,H,M2,partial,,0009,tests/eval_tests.cpp; build 0009 verification in roadmap,Cold 6 executions; warm 6 hits; edited 4 executions and 2 hits; bounded LRU; serial session only; hash keys and parallel scheduling pending
+DFX-F-0003,Caché de resultados por nodo con claves hash,"H, P",M2,partial,,0009,tests/eval_tests.cpp; build 0009 verification in roadmap,Cold 6 executions; warm 6 hits; edited 4 executions and 2 hits; bounded LRU; serial session only; hash keys and parallel scheduling pending
+DFX-F-0004,Evaluación perezosa: solo se computa lo que pide la salida visible,H,M2,partial,,0009,tests/eval_tests.cpp; build 0009 verification in roadmap,Cold 6 executions; warm 6 hits; edited 4 executions and 2 hits; bounded LRU; serial session only; hash keys and parallel scheduling pending
 DFX-F-0005,Expresiones en parámetros (Python y lenguaje propio),H,M2,planned,,,,
 DFX-F-0006,Referencias entre parámetros y entre nodos (rutas relativas),H,M2,planned,,,,
 DFX-F-0007,Parámetros animables con keyframes,H,M2,planned,,,,

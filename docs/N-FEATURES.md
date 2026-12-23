@@ -8,9 +8,9 @@
 | ID | Feature | Origin | Target | Status |
 |---|---|---|---|---|
 | DFX-F-0001 | Grafo dirigido de nodos con evaluación bajo demanda (cooking) | H | M2 | partial |
-| DFX-F-0002 | Invalidación incremental: solo se recalculan los nodos dependientes | H | M2 | planned |
-| DFX-F-0003 | Caché de resultados por nodo con claves hash | H, P | M2 | planned |
-| DFX-F-0004 | Evaluación perezosa: solo se computa lo que pide la salida visible | H | M2 | planned |
+| DFX-F-0002 | Invalidación incremental: solo se recalculan los nodos dependientes | H | M2 | partial |
+| DFX-F-0003 | Caché de resultados por nodo con claves hash | H, P | M2 | partial |
+| DFX-F-0004 | Evaluación perezosa: solo se computa lo que pide la salida visible | H | M2 | partial |
 | DFX-F-0005 | Expresiones en parámetros (Python y lenguaje propio) | H | M2 | planned |
 | DFX-F-0006 | Referencias entre parámetros y entre nodos (rutas relativas) | H | M2 | planned |
 | DFX-F-0007 | Parámetros animables con keyframes | H | M2 | planned |
