@@ -1,0 +1,12 @@
+build: '0004'
+parent_commit: '774a302c44cb731b2f3bfc48669d74b7a7f2d0da'
+commit: 'See external BUILD-COMMIT.json'
+status: verified-platform
+feature_ids: [DFX-F-0736]
+spec_ids: [SPEC-005]
+platforms: [Linux]
+results: {debug: '18/18', release: '18/18', asan_ubsan: '18/18'}
+reviewer: null
+approval: null
+known_failures: []
+deviations: ['Record codec only; full project schema and migrations pending', 'Windows and independent review pending', 'No crash durability guarantee']

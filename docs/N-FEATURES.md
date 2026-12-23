@@ -742,6 +742,6 @@
 | DFX-F-0733 | Clean-room provenance and dependency license audit | DFX | M0 | planned |
 | DFX-F-0734 | Headless CLI bootstrap and diagnostics | DFX | M0 | verified-linux-debug |
 | DFX-F-0735 | Windows ARM64 and mobile runtime feasibility | DFX | M13 | planned |
-| DFX-F-0736 | Versioned project schema and atomic writes | DFX | M1 | planned |
+| DFX-F-0736 | Versioned project schema and atomic writes | DFX | M1 | partial |
 | DFX-F-0737 | Stable built-in type IDs across sessions | DFX | M1 | planned |
 | DFX-F-0738 | Resource cancellation and bounded execution | DFX | M2 | planned |

@@ -11,8 +11,8 @@ Build 0001: bootstrap, CLI, errors/logging; prior report 5/5 Debug and Release. 
 | 0001 | Bootstrap | none | CLI and core tests | historical verified |
 | 0002 | Data model | 0001 | UUID, IDs, values, registry tests | Linux Debug verified |
 | 0003 | Memory/buffers | 0002 | SPEC-004; lifetime, bounds, alignment, overflow, AoS/SoA, accounting, benchmark | Linux verified; review pending |
-| 0004 | Serialization | 0003 | SPEC-005; versioned round-trip, malformed files, atomic save | planned |
-| 0005 | Transactions | 0004 | SPEC-006; atomic rollback and undo/redo | planned |
+| 0004 | Serialization | 0003 | SPEC-005; versioned round-trip, malformed files, atomic save | partial (Linux verified) |
+| 0005 | Transactions | 0004 | SPEC-006; atomic rollback and undo/redo | partial (Linux verified) |
 | 0006 | Node registry | 0002 | typed descriptors, stable IDs, duplicate rejection | planned |
 | 0007 | Graph engine | 0005,0006 | SPEC-007; typed connections, cycle rejection | planned |
 | 0008 | Evaluator | 0007 | SPEC-008; deterministic DAG evaluation, diagnostics | planned |

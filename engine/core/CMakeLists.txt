@@ -1,4 +1,4 @@
-add_library(deusfx_core STATIC src/core.cpp src/data.cpp)
+add_library(deusfx_core STATIC src/core.cpp src/data.cpp src/serialization.cpp)
 add_library(deusfx::core ALIAS deusfx_core)
 target_include_directories(deusfx_core PUBLIC include "${CMAKE_CURRENT_BINARY_DIR}/generated")
 configure_file(include/deusfx/version.hpp.in generated/deusfx/version.hpp @ONLY)
